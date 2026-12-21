@@ -79,7 +79,7 @@ structure, names, types, and values.
 
 `src/pysos_sysml/sos.sysml` is package data (`[tool.setuptools.package-data]`).
 `pysos_sysml.SOS_FILE` names it and `pysos_sysml.sos_definitions()` returns its
-real path, mirroring `pyssp_sysml_definitions.core_definitions()`. The loader
+real path, mirroring `pycps_sysml_definitions.core_definitions()`. The loader
 adds it as an include root on every load; a primary model still has to import
 `PysosSoS::*` to see `LaunchSpec`.
 
